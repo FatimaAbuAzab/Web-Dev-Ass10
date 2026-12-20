@@ -1,4 +1,4 @@
-# Profile Card Generator (Week 10 - Task 01)
+ Profile Card Generator (Week 10 - Task 01)
 
 A PHP profile card generator with 5 sample profiles, role colors, stats, and a `GET` search box.
 
